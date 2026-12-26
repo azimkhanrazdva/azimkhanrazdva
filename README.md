@@ -1,4 +1,4 @@
-## Start here
+##
 
 | Project | What it does |
 |---|---|
