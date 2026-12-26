@@ -17,5 +17,3 @@
 - [fintrace](https://github.com/azimkhanrazdva/fintrace): explainable graph analysis of suspicious transactions
 
 Python, FastAPI, Docker, GitHub Actions. Issues and pull requests are welcome in any of these repositories.
-
-Можно писать и по-русски.
