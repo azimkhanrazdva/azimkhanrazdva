@@ -1,8 +1,3 @@
-# Hi, I'm Azimkhan
-
-I build security tools around AI: testing agents and AI triage against attacks, automating SOC work, and keeping
-personal data out of language models.
-
 ## Start here
 
 | Project | What it does |
